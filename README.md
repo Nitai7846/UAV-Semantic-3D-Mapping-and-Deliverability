@@ -21,15 +21,15 @@ The combined demonstrations show aerial imagery, projected delivery candidates, 
 
 #### Sequence 1 — vid_10
 
-https://github.com/user-attachments/assets/bd47892a-f0f8-42eb-88a3-116fd0d3a702
+https://github.com/user-attachments/assets/7df3c17b-36b7-4a98-9d83-4d9920ab53cd
 
 #### Sequence 2 — vid_11
 
-https://github.com/user-attachments/assets/76a51b13-22bc-442d-9246-d0b3591fe453
+https://github.com/user-attachments/assets/36d6a956-69d6-47b5-b129-d3328c971c84
 
 #### Sequence 3 — vid_12
 
-https://github.com/user-attachments/assets/7015be00-c588-45c9-9f6c-1a2ccc34a5bd
+https://github.com/user-attachments/assets/35237f99-70f3-4b08-837c-a54d55d1cf0b
 
 Source imagery: See&Say — Ghazanfari and Wei (2026).
 
@@ -37,15 +37,15 @@ Source imagery: See&Say — Ghazanfari and Wei (2026).
 
 #### Sequence 1 — 100_0006
 
-https://github.com/user-attachments/assets/139452b8-dc1f-44c8-9d41-978194425706
+https://github.com/user-attachments/assets/4ed3856a-b405-4d14-90ec-53dbc90e52c1
 
 #### Sequence 2 — 100_0031
 
-https://github.com/user-attachments/assets/c0b83f28-17ae-498d-98a4-872995f7d8d2
+https://github.com/user-attachments/assets/bc056026-1b65-4370-9c6e-aec3fc70aa6c
 
 #### Sequence 3 — 100_0036
 
-https://github.com/user-attachments/assets/f3306e7c-ed7f-4242-a90e-92c7fa8597bb
+https://github.com/user-attachments/assets/6949d23a-3fc4-4f2e-939e-94f079e25884
 
 Source imagery: MESSI — Pinkovich et al. (2025), CC BY-NC-SA 3.0. Visualizations are derived from the original dataset.
 
@@ -136,5 +136,5 @@ The project is an offline experimental perception system. Absolute metric geomet
 
 All original datasets and third-party models remain subject to their respective licenses.
 
-https://github.com/user-attachments/assets/64ce02bc-419b-4699-bd9c-9a4bf9eeb5e1
+
 

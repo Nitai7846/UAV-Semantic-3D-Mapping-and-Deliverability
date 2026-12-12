@@ -4,12 +4,6 @@ An end-to-end UAV perception pipeline combining aerial semantic segmentation, mo
 
 Developed as an independent computer vision project using Texas A&M University's High Performance Research Computing resources.
 
-## Technical Report
-
-[View the Technical Report (PDF)](docs/Technical_Report.pdf)
-
-The report provides a technical overview of the perception
-pipeline, methodology, experimental results and limitations.
 
 ## Project Highlights
 
@@ -56,6 +50,8 @@ https://github.com/user-attachments/assets/6949d23a-3fc4-4f2e-939e-94f079e25884
 
 Source imagery: MESSI — Pinkovich et al. (2025), CC BY-NC-SA 3.0. Visualizations are derived from the original dataset.
 
+
+
 ## System Architecture
 
 ```mermaid
@@ -74,6 +70,13 @@ flowchart TD
     I --> K
     K --> L[Temporal Deliverability Status]
 ```
+
+## Technical Report
+
+[View the Technical Report (PDF)](docs/Technical_Report.pdf)
+
+The report provides a technical overview of the perception
+pipeline, methodology, experimental results and limitations.
 
 ## Semantic Segmentation
 

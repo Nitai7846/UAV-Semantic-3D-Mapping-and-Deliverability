@@ -7,7 +7,7 @@ Developed as an independent computer vision project using Texas A&M University's
 ## Project Highlights
 
 - **14,094 images** across four aerial datasets, harmonized into 11 semantic classes.
-- **69.66% test mIoU** using fine-tuned EoMT-DINOv3.
+- **70% test mIoU** using fine-tuned EoMT-DINOv3.
 - **3,041 mapped frames** across six core flight sequences, with additional urban path-flight experiments.
 - **66.2% reduction in cross-frame alignment error** following robust depth-scale optimization.
 - Persistent semantic surface mapping with separate dynamic obstacle observations.

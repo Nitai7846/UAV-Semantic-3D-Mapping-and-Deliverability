@@ -4,6 +4,13 @@ An end-to-end UAV perception pipeline combining aerial semantic segmentation, mo
 
 Developed as an independent computer vision project using Texas A&M University's High Performance Research Computing resources.
 
+## Technical Report
+
+[View the Technical Report (PDF)](docs/Technical_Report.pdf)
+
+The report provides a technical overview of the perception
+pipeline, methodology, experimental results and limitations.
+
 ## Project Highlights
 
 - **14,094 images** across four aerial datasets, harmonized into 11 semantic classes.

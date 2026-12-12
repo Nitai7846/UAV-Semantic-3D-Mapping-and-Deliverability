@@ -1,0 +1,221 @@
+{
+  "encoding": "rgb",
+  "entries": [
+    {
+      "name": "unlabeled",
+      "native": [
+        0,
+        0,
+        0
+      ],
+      "unified_id": 255
+    },
+    {
+      "name": "paved-area",
+      "native": [
+        128,
+        64,
+        128
+      ],
+      "unified_id": 4
+    },
+    {
+      "name": "dirt",
+      "native": [
+        130,
+        76,
+        0
+      ],
+      "unified_id": 5
+    },
+    {
+      "name": "grass",
+      "native": [
+        0,
+        102,
+        0
+      ],
+      "unified_id": 5
+    },
+    {
+      "name": "gravel",
+      "native": [
+        112,
+        103,
+        87
+      ],
+      "unified_id": 5
+    },
+    {
+      "name": "water",
+      "native": [
+        28,
+        42,
+        168
+      ],
+      "unified_id": 8
+    },
+    {
+      "name": "rocks",
+      "native": [
+        48,
+        41,
+        30
+      ],
+      "unified_id": 6
+    },
+    {
+      "name": "pool",
+      "native": [
+        0,
+        50,
+        89
+      ],
+      "unified_id": 8
+    },
+    {
+      "name": "vegetation",
+      "native": [
+        107,
+        142,
+        35
+      ],
+      "unified_id": 255
+    },
+    {
+      "name": "roof",
+      "native": [
+        70,
+        70,
+        70
+      ],
+      "unified_id": 3
+    },
+    {
+      "name": "wall",
+      "native": [
+        102,
+        102,
+        156
+      ],
+      "unified_id": 3
+    },
+    {
+      "name": "window",
+      "native": [
+        254,
+        228,
+        12
+      ],
+      "unified_id": 3
+    },
+    {
+      "name": "door",
+      "native": [
+        254,
+        148,
+        12
+      ],
+      "unified_id": 3
+    },
+    {
+      "name": "fence",
+      "native": [
+        190,
+        153,
+        153
+      ],
+      "unified_id": 10
+    },
+    {
+      "name": "fence-pole",
+      "native": [
+        153,
+        153,
+        153
+      ],
+      "unified_id": 10
+    },
+    {
+      "name": "person",
+      "native": [
+        255,
+        22,
+        96
+      ],
+      "unified_id": 0
+    },
+    {
+      "name": "dog",
+      "native": [
+        102,
+        51,
+        0
+      ],
+      "unified_id": 1
+    },
+    {
+      "name": "car",
+      "native": [
+        9,
+        143,
+        150
+      ],
+      "unified_id": 2
+    },
+    {
+      "name": "bicycle",
+      "native": [
+        119,
+        11,
+        32
+      ],
+      "unified_id": 2
+    },
+    {
+      "name": "tree",
+      "native": [
+        51,
+        51,
+        0
+      ],
+      "unified_id": 7
+    },
+    {
+      "name": "bald-tree",
+      "native": [
+        190,
+        250,
+        190
+      ],
+      "unified_id": 7
+    },
+    {
+      "name": "ar-marker",
+      "native": [
+        112,
+        150,
+        146
+      ],
+      "unified_id": 255
+    },
+    {
+      "name": "obstacle",
+      "native": [
+        2,
+        135,
+        115
+      ],
+      "unified_id": 10
+    },
+    {
+      "name": "conflicting",
+      "native": [
+        255,
+        0,
+        0
+      ],
+      "unified_id": 255
+    }
+  ]
+}

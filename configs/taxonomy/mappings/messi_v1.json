@@ -1,0 +1,166 @@
+{
+  "encoding": "indexed",
+  "source": "messi-dataset/mmsegmentation/mmseg/datasets/alta.py",
+  "entries": [
+    {
+      "name": "background",
+      "native": 0,
+      "unified_id": 255,
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "bicycle",
+      "native": 1,
+      "unified_id": 2,
+      "rgb": [
+        255,
+        50,
+        50
+      ]
+    },
+    {
+      "name": "building",
+      "native": 2,
+      "unified_id": 3,
+      "rgb": [
+        255,
+        127,
+        50
+      ]
+    },
+    {
+      "name": "fence",
+      "native": 3,
+      "unified_id": 10,
+      "rgb": [
+        255,
+        204,
+        50
+      ]
+    },
+    {
+      "name": "other objects",
+      "native": 4,
+      "unified_id": 10,
+      "rgb": [
+        229,
+        255,
+        50
+      ]
+    },
+    {
+      "name": "person",
+      "native": 5,
+      "unified_id": 0,
+      "rgb": [
+        153,
+        255,
+        50
+      ]
+    },
+    {
+      "name": "pole",
+      "native": 6,
+      "unified_id": 10,
+      "rgb": [
+        76,
+        255,
+        50
+      ]
+    },
+    {
+      "name": "rough terrain",
+      "native": 7,
+      "unified_id": 6,
+      "rgb": [
+        50,
+        255,
+        101
+      ]
+    },
+    {
+      "name": "shed",
+      "native": 8,
+      "unified_id": 3,
+      "rgb": [
+        50,
+        255,
+        178
+      ]
+    },
+    {
+      "name": "soft terrain",
+      "native": 9,
+      "unified_id": 5,
+      "rgb": [
+        50,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "stairs",
+      "native": 10,
+      "unified_id": 255,
+      "rgb": [
+        50,
+        178,
+        255
+      ]
+    },
+    {
+      "name": "transportation terrain",
+      "native": 11,
+      "unified_id": 4,
+      "rgb": [
+        50,
+        101,
+        255
+      ]
+    },
+    {
+      "name": "vegetation",
+      "native": 12,
+      "unified_id": 7,
+      "rgb": [
+        76,
+        50,
+        255
+      ]
+    },
+    {
+      "name": "vehicle",
+      "native": 13,
+      "unified_id": 2,
+      "rgb": [
+        153,
+        50,
+        255
+      ]
+    },
+    {
+      "name": "walking terrain",
+      "native": 14,
+      "unified_id": 4,
+      "rgb": [
+        229,
+        50,
+        255
+      ]
+    },
+    {
+      "name": "water",
+      "native": 15,
+      "unified_id": 8,
+      "rgb": [
+        255,
+        50,
+        204
+      ]
+    }
+  ]
+}

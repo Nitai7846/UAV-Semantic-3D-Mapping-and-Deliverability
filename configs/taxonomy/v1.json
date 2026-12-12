@@ -1,0 +1,51 @@
+{
+  "version": "v1",
+  "num_classes": 11,
+  "ignore_index": 255,
+  "classes": [
+    {
+      "id": 0,
+      "name": "person"
+    },
+    {
+      "id": 1,
+      "name": "animal"
+    },
+    {
+      "id": 2,
+      "name": "vehicle"
+    },
+    {
+      "id": 3,
+      "name": "structure"
+    },
+    {
+      "id": 4,
+      "name": "hard_surface"
+    },
+    {
+      "id": 5,
+      "name": "soft_ground"
+    },
+    {
+      "id": 6,
+      "name": "rough_ground"
+    },
+    {
+      "id": 7,
+      "name": "tree_shrub"
+    },
+    {
+      "id": 8,
+      "name": "water"
+    },
+    {
+      "id": 9,
+      "name": "sky"
+    },
+    {
+      "id": 10,
+      "name": "obstacle_object"
+    }
+  ]
+}

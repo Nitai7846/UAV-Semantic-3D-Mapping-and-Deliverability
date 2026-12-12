@@ -1,0 +1,60 @@
+{
+  "encoding": "integer",
+  "entries": [
+    {
+      "name": "unlabeled",
+      "native": 0,
+      "unified_id": 255
+    },
+    {
+      "name": "landing_pad",
+      "native": 1,
+      "unified_id": 255
+    },
+    {
+      "name": "person",
+      "native": 2,
+      "unified_id": 0
+    },
+    {
+      "name": "animal",
+      "native": 3,
+      "unified_id": 1
+    },
+    {
+      "name": "vehicle",
+      "native": 4,
+      "unified_id": 2
+    },
+    {
+      "name": "object",
+      "native": 5,
+      "unified_id": 10
+    },
+    {
+      "name": "grass",
+      "native": 6,
+      "unified_id": 5
+    },
+    {
+      "name": "tree_bush",
+      "native": 7,
+      "unified_id": 7
+    },
+    {
+      "name": "pavement",
+      "native": 8,
+      "unified_id": 4
+    },
+    {
+      "name": "structure",
+      "native": 9,
+      "unified_id": 3
+    },
+    {
+      "name": "sky",
+      "native": 10,
+      "unified_id": 9
+    }
+  ]
+}

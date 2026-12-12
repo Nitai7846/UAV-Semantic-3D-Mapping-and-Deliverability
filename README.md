@@ -76,7 +76,7 @@ Four aerial datasets were combined into a unified semantic taxonomy. Three segme
 |---|---:|
 | SegFormer-B0 | 56.95% |
 | Mask2Former + Swin-S | 67.86% |
-| **EoMT-DINOv3** | **69.66%** |
+| **EoMT-DINOv3** | **70.00%** |
 
 EoMT-DINOv3 was selected for downstream semantic reconstruction and mapping.
 
